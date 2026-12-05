@@ -1,0 +1,6 @@
+{
+  "name": "MySelf",
+  "description": "A private personal space for daily check-ins, reflections, habits, and personal identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
